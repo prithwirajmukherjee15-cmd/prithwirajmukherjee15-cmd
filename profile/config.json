@@ -1,0 +1,80 @@
+{
+  "username": "prithwirajmukherjee15-cmd",
+  "name": "PRITHWIRAJ",
+  "role": "Brand marketer who turns good products into stories people repeat",
+  "location": "Angers, France",
+  "website": "https://prithwirajmukherjee.vercel.app",
+  "photo": { "file": "avatar.jpg", "crop": { "left": 45, "top": 12, "size": 330 }, "round": true },
+
+  "about": [
+    { "message": "looking for an end-of-studies internship in brand marketing, Jan 2027", "date": "today" },
+    { "message": "learning French, A2 and counting", "date": "this week" },
+    { "message": "shipped the Fall '26 launch copy for BAWSE and Sweat Supply", "date": "Aug 2026" },
+    { "message": "took DropDial to market in 11 languages", "date": "2026" },
+    { "message": "moved to Angers for a master's in marketing at ESSCA", "date": "2025" },
+    { "message": "onboarded international OEM clients at National Carbon Brush", "date": "2024" },
+    { "message": "hit a 60% attach rate on the floor at Decathlon", "date": "2022" },
+    { "message": "init: BA English Literature, Kolkata", "date": "2021" }
+  ],
+
+  "stack": [
+    { "name": "Analytics", "icon": "googleanalytics" },
+    { "name": "Tag Manager", "icon": "googletagmanager" },
+    { "name": "Looker", "icon": "looker" },
+    { "name": "Semrush", "icon": "semrush" },
+    { "name": "HubSpot", "icon": "hubspot" },
+    { "name": "Excel", "draw": "sheet" },
+    { "name": "SQL", "draw": "database" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "Framer", "icon": "framer" },
+    { "name": "Canva", "draw": "brush" },
+    { "name": "Miro", "icon": "miro" },
+    { "name": "WordPress", "icon": "wordpress" },
+    { "name": "Notion", "icon": "notion" },
+    { "name": "Airtable", "icon": "airtable" },
+    { "name": "Zapier", "icon": "zapier" },
+    { "name": "Claude", "icon": "claude" }
+  ],
+
+  "projects": [
+    {
+      "name": "DropDial",
+      "repo": "DropDial",
+      "url": "https://prithwirajmukherjee.vercel.app/work/dropdial/",
+      "description": "Took a free, open-source file converter to market in 11 languages.",
+      "language": "Python",
+      "tags": ["positioning", "launch", "localisation"]
+    },
+    {
+      "name": "Dapper Den",
+      "repo": "DapperDen-Clothing",
+      "url": "https://prithwirajmukherjee.vercel.app/work/dapperden/",
+      "description": "A streetwear store rebuilt to answer the next doubt first.",
+      "language": "JavaScript",
+      "tags": ["CRO audit", "e-commerce", "lifecycle"]
+    },
+    {
+      "name": "Traackly",
+      "repo": "Traackly",
+      "url": "https://prithwirajmukherjee.vercel.app/work/traackly/",
+      "description": "A request tracker so every change reaches the factory floor.",
+      "language": "Go",
+      "tags": ["product", "PRD", "B2B"]
+    },
+    {
+      "name": "Svaagat Travels",
+      "repo": "Svaagat-Travels",
+      "url": "https://prithwirajmukherjee.vercel.app/work/svaagat/",
+      "description": "Four travel desks, one portal, with a full go-to-market plan.",
+      "language": "JavaScript",
+      "tags": ["GTM", "ICP", "funnels"]
+    }
+  ],
+
+  "links": [
+    { "label": "Portfolio", "url": "https://prithwirajmukherjee.vercel.app", "draw": "globe" },
+    { "label": "LinkedIn", "url": "https://www.linkedin.com/in/prithwirajmukherjee38", "draw": "linkedin" },
+    { "label": "Instagram", "url": "https://www.instagram.com/_prithwirajm", "icon": "instagram" },
+    { "label": "Email", "url": "mailto:prithwirajmukherjee15@gmail.com", "icon": "gmail" }
+  ]
+}
