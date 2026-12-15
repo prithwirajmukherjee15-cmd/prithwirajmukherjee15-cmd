@@ -476,15 +476,19 @@ async function streakCard(t) {
   const P = 15, S = 12, X0 = 40, Y0 = 88;
   const first = new Date(days[0].date + "T00:00:00Z").getUTCDay();
   const pos = (i) => ({ col: Math.floor((i + first) / 7), row: (i + first) % 7 });
-  let lastMonth = -1;
+  let lastMonth = -1, lastLabelCol = -9;
   days.forEach((day, i) => {
     const { col, row } = pos(i);
     const x = X0 + col * P, y = Y0 + row * P;
     const m = new Date(day.date + "T00:00:00Z").getUTCMonth();
-    if (m !== lastMonth && row <= 1 && col < 52) {
-      body += `<text x="${x}" y="${Y0 - 10}" font-size="11" fill="${t.sub}">${MONTHS[m]}</text>`;
+    if (m !== lastMonth) {
+      // Label a month where it starts, unless the last label is too close.
+      if (col - lastLabelCol >= 3 && col < 52) {
+        body += `<text x="${x}" y="${Y0 - 10}" font-size="11" fill="${t.sub}">${MONTHS[m]}</text>`;
+        lastLabelCol = col;
+      }
       lastMonth = m;
-    } else if (m !== lastMonth && col === 0) lastMonth = m;
+    }
     const lv = level(day.count);
     body += lv === 0
       ? `<rect x="${x}" y="${y}" width="${S}" height="${S}" rx="2" fill="${t.sq[0]}"/>`
