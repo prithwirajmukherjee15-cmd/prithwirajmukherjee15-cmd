@@ -322,7 +322,7 @@ async function headerCard(t, mode) {
       const level = rnd() < 0.55 ? 1 + Math.floor(rnd() * rnd() * 4) : 0;
       if (level) body += `<rect class="r" ${d(0.4 + rnd() * 0.6)} x="${x}" y="${y}" width="${NS}" height="${NS}" rx="2" fill="${t.sq[level]}"/>`;
       if (lit.has(`${gx},${gy}`)) {
-        body += `<rect class="p" ${d(2.2 + gx * 0.04 + rnd() * 0.08)} x="${x}" y="${y}" width="${NS}" height="${NS}" rx="2" fill="${t.sq[3]}"/>`;
+        body += `<rect class="pn" ${d(2.2 + gx * 0.04 + rnd() * 0.08)} x="${x}" y="${y}" width="${NS}" height="${NS}" rx="2" fill="${t.sq[3]}"/>`;
         clip += `<rect x="${x}" y="${y}" width="${NS}" height="${NS}" rx="2"/>`;
       }
     }
@@ -338,7 +338,11 @@ async function headerCard(t, mode) {
   if (config.website) {
     body += `<text class="f" ${d(4.2)} x="${NX}" y="${r1(ty + 62)}" font-size="13" fill="${t.sub}">↗ ${esc(config.website.replace(/^https?:\/\//, ""))}</text>`;
   }
-  const css = `.sw{transform-box:view-box;transform-origin:0 0;animation:sw ${T}s ease-in-out infinite both}
+  // The name clears earlier than the other squares, so it is gone before the
+  // random graph comes back at the start of the next loop.
+  const css = `.pn{transform-box:fill-box;transform-origin:center;animation:popn ${T}s cubic-bezier(.2,.9,.3,1.25) infinite both}
+@keyframes popn{0%{opacity:0;transform:scale(.25)}4%{opacity:1;transform:scale(1.15)}6.5%{transform:scale(1)}62%{opacity:1;transform:scale(1)}68%,100%{opacity:0;transform:scale(.4)}}
+.sw{transform-box:view-box;transform-origin:0 0;animation:sw ${T}s ease-in-out infinite both}
 @keyframes sw{0%,30%{transform:translateX(0)}46%,100%{transform:translateX(${r1(gw + 320)}px)}}`;
   return svg({ w: W, h: H, T, css, title: `${config.name}: ${config.role}, ${config.location}`, body });
 }
