@@ -518,7 +518,7 @@ async function streakCard(t) {
     body += `<g class="f" ${d(0.5 + i * 0.3)}><text x="${sx}" y="${y}" font-size="22" font-weight="700" fill="${i === 2 ? t.accent : t.text}">${esc(big)}</text>` +
       `<text x="${sx}" y="${y + 18}" font-size="11" fill="${t.sub}">${esc(label)}${note ? " · " + esc(note) : ""}</text></g>`;
   });
-  const title = `Contributions: ${data.calendar.total} in the past year, current streak ${current} days, longest streak ${longest.len} days${SAMPLE ? " (sample data)" : ""}`;
+  const title = `Contributions: ${data.calendar.total} in the past year, current streak ${current} ${current === 1 ? "day" : "days"}, longest streak ${longest.len} ${longest.len === 1 ? "day" : "days"}${SAMPLE ? " (sample data)" : ""}`;
   return svg({ w: W, h: H, T, title, body });
 }
 
